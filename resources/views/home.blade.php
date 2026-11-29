@@ -204,7 +204,7 @@
                 <label class="check"><input type="checkbox" id="marketing"><span>Chci dostávat novinky, nabídky a informace o kurzech SPNK e-mailem. Souhlas mohu kdykoliv odvolat. <span class="hint-s">(Nepovinné, na soutěž to nemá vliv.)</span></span></label>
                 <p class="err" id="formErr" role="alert" hidden></p>
                 <button class="btn btn-primary" type="submit">Zařadit mě do slosování</button>
-                <p class="consent">Odesláním formuláře potvrzuji, že jsem se seznámil/a s <a href="#pravidla" data-open-rules>úplnými pravidly soutěže</a> a <a href="#" id="privacyLink">zásadami zpracování osobních údajů</a>.</p>
+                <p class="consent">Odesláním formuláře potvrzuji, že jsem se seznámil/a s <a href="#pravidla" data-open-rules>úplnými pravidly soutěže</a>.</p>
             </div>
             <div class="win" id="ok" hidden tabindex="-1">
                 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -228,7 +228,6 @@
         <div class="draw-grid">
             <div><h3>Dvě skupiny</h3><p>Po skončení soutěže 14. 12. v 15:00 rozdělíme všechny správné odpovědi podle zvolené výhry na dvě skupiny – sonický kartáček a Body Groomer.</p></div>
             <div><h3>Vánoční živé losování</h3><p>E-mailové adresy všech platných soutěžících vytiskneme a vložíme do losování. Vše natočíme jako vánoční živé losování. Vylosujeme 2 výherce sonického kartáčku a 2 výherce Philips Body Groomeru.</p></div>
-            <div><h3>Bez osobních údajů</h3><p>E-mailové adresy ani jiné osobní údaje nebudou ve videu čitelné ani veřejně zveřejněné. Výherce kontaktujeme e-mailem. Pokud se do 5 pracovních dnů neozve, vylosujeme náhradníka.</p></div>
         </div>
         <div class="who-can" aria-label="Kdo může soutěžit"><span>Od 18 let</span><span>Doručovací adresa v ČR</span><span>Jedna účast na osobu</span><span>Výhru nelze směnit za peníze</span></div>
     </div>
@@ -287,9 +286,12 @@
 
                 <h3>8. Ochrana osobních údajů</h3>
                 <p>Odesláním soutěžního formuláře bere účastník na vědomí, že Pořadatel bude zpracovávat jeho osobní údaje v rozsahu nezbytném pro organizaci, administraci, vyhodnocení soutěže a předání výher.</p>
-                <p>Údaje budou zpracovávány pouze po dobu nezbytnou pro realizaci soutěže a splnění souvisejících právních povinností.</p>
-                <p>Pokud bude součástí formuláře možnost přihlásit se k odběru obchodních sdělení, bude tento souhlas dobrovolný a oddělený od účasti v soutěži. Udělení marketingového souhlasu nebude podmínkou účasti ani nebude mít vliv na šanci na výhru.</p>
-                <p>Podrobné informace o zpracování osobních údajů jsou uvedeny v zásadách ochrany osobních údajů Pořadatele.</p>
+                <p>Správcem osobních údajů soutěžících je Pořadatel. Osobní údaje jsou zpracovávány za účelem organizace a vyhodnocení soutěže a předání výher na základě plnění smluvního vztahu vzniklého účastí v soutěži, plnění právních povinností a oprávněného zájmu Pořadatele na ochraně právních nároků a předcházení podvodům.</p>
+                <p>Poskytnutí osobních údajů je podmínkou účasti v soutěži. Údaje budou uchovávány po dobu konání soutěže a následně 3 měsíce od jejího ukončení, nevyžaduje-li jejich delší uchování ochrana právních nároků nebo právní předpis.</p>
+                <p>Za účelem zajištění transparentnosti vyhodnocení soutěže může Pořadatel zveřejnit křestní jméno a příjmení výherců na svých sociálních sítích, a to na základě svého oprávněného zájmu.</p>
+                <p>Příjemci osobních údajů mohou být marketingová agentura, poskytovatelé hostingových, IT a e-mailových služeb a poskytovatelé doručovacích služeb.</p>
+                <p>Zpracování údajů za účelem zasílání obchodních sdělení je založeno na samostatném dobrovolném souhlasu, který lze kdykoliv odvolat a jehož udělení není podmínkou účasti v soutěži.</p>
+                <p>Soutěžící má za podmínek stanovených GDPR právo na přístup k osobním údajům, jejich opravu, výmaz, omezení zpracování, přenositelnost a právo vznést námitku proti zpracování založenému na oprávněném zájmu. Tato práva může uplatnit na e-mailové adrese miroslav.smid@spnk.cz. Soutěžící má rovněž právo podat stížnost u Úřadu pro ochranu osobních údajů (<a href="https://uoou.gov.cz/">www.uoou.gov.cz</a>).</p>
 
                 <h3>9. Další podmínky</h3>
                 <p>Pořadatel si vyhrazuje právo vyřadit ze soutěže účastníka, který poruší tato pravidla, uvede nepravdivé údaje, pokusí se soutěž technicky či jiným způsobem obejít nebo se bude snažit získat neoprávněnou výhodu.</p>
@@ -299,7 +301,7 @@
 
                 <h3>10. Závěrečné ustanovení</h3>
                 <p>Účastí v soutěži soutěžící potvrzuje, že se s těmito pravidly seznámil a souhlasí s nimi.</p>
-                <p class="upd">Tato pravidla jsou platná a účinná od [datum].</p>
+                <p class="upd">Tato pravidla jsou platná a účinná od 1.12.2026.</p>
             </div>
         </details>
     </div>
