@@ -1,27 +1,13 @@
 <!doctype html>
-<!--
-  ROBERTOVY VÁNOCE – landing page vánoční soutěže SPNK × Philips
-  Navržená adresa: spnk.cz/vanoce
-
-  POZNÁMKY PRO WEBAŘE
-  1) Vše je v jednom souboru (HTML + CSS + JS). Externě se načítají jen písma z Google Fonts
-     (Figtree, Oswald, Caveat).
-  2) Nastavení je v objektu CONFIG ve spodním skriptu stránky:
-     - START_DATE / END_DATE: doba soutěže 1. 12. 2026 – 14. 12. 2026 15:00 (Europe/Prague).
-     - Formulář odesílá JSON na pojmenovanou Laravel route contest-entries.store.
-     - PRIVACY_URL: odkaz na zásady ochrany osobních údajů SPNK (doplnit).
-  3) Server MUSÍ sám ověřit: heslo (BAGRY, bez ohledu na velikost písmen), dobu konání,
-     jednu účast na e-mail a platný e-mail. Kontrola v prohlížeči je jen pro uživatele.
-  4) Pro testování před 1. 12. přidejte na konec adresy #test – vypne kontrolu data v prohlížeči.
-  5) V pravidlech (sekce #pravidla) zůstává k doplnění „[datum]“ účinnosti.
-  6) Odkazy „Jdu hledat“ vedou na https://www.spnk.cz/ – případně upravit.
--->
 <html lang="cs">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>Robertovy Vánoce</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('images/apple-touch-icon.png') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/favicon-16x16.png') }}">
     <meta name="description" content="Vánoční soutěž SPNK × Philips: najdi 5 Robertových stop na webu, slož heslo a vyber si výhru.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
