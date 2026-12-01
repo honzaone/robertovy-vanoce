@@ -132,7 +132,6 @@
         </div>
         <ol class="steps">
             <li><span><strong>Najdi</strong>Na webu je schovaných 5 Robertových vánočních stop.</span></li>
-            <li><span><strong>Rozklikni</strong>Každá ti dá jedno písmeno a navede tě k další.</span></li>
             <li><span><strong>Poskládej</strong>Písmena jsou zpřeházená. Slož z nich heslo.</span></li>
             <li><span><strong>Vyhraj</strong>Vrať se sem, napiš heslo a vyber si: zuby, nebo chlupy?</span></li>
         </ol>
